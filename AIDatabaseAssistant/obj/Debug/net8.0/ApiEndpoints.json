@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "AIDatabaseAssistant.Controllers.AIAssistantController",
+    "Method": "Ask",
+    "RelativePath": "api/AIAssistant",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "AIDatabaseAssistant.Models.QueryRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
